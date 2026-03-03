@@ -12,29 +12,33 @@ code {
     monospace;
 }
 
-.nav-link{
-  margin-left: 40px;
+.nav-item {
+  margin-left: 20px;
 }
 
-#supportHero{
-  background-color: rgb(56, 126, 209);
+.uselink {
+  margin-bottom: 20px;
+}
+
+.uselink a {
+  text-decoration: none;
+  color: #424242;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.1px;
+}
+
+#supportHero {
+  background-color: #387ed1;
   color: white;
 }
 
-#supportHero a{
+#supportHero a {
   color: white;
 }
 
-#supportWrapper{
+#supportWrapper {
   display: flex;
   justify-content: space-between;
   margin: 0 150px;
-}
-
-#supportHero input{
-  padding: 20px 50px;
-  width: 100%;
-  font-size: 20px;
-  border-radius: 10px;
-  border: none;
 }

@@ -11,8 +11,23 @@ const Holdings = () => {
     axios.get("http://localhost:3002/allHoldings").then((res) => {
       // console.log(res.data);
       setAllHoldings(res.data);
+    }).catch(err => {
+      console.error("Failed to fetch holdings:", err.message);
     });
   }, []);
+
+  const labels = allHoldings.map((subArray) => subArray["name"]);
+
+  const data = {
+    labels,
+    datasets: [
+      {
+        label: "Stock Price",
+        data: allHoldings.map((stock) => stock.price),
+        backgroundColor: "rgba(255, 90, 132, 0.5)",
+      },
+    ],
+  };
 
   return (
     <>
@@ -73,6 +88,7 @@ const Holdings = () => {
           <p>P&L</p>
         </div>
       </div>
+      <VerticalGraph data={data} />
     </>
   );
 };

@@ -3,7 +3,9 @@ require("dotenv").config();
 const express = require("express");
 const mongoose = require("mongoose");
 const bodyParser = require("body-parser");
+const cookieParser = require("cookie-parser");
 const cors = require("cors");
+const authRoute = require("./routes/AuthRoute");
 
 const { HoldingsModel } = require("./model/HoldingsModel");
 
@@ -17,6 +19,10 @@ const app = express();
 
 app.use(cors());
 app.use(bodyParser.json());
+
+app.use(cookieParser());
+
+app.use(express.json());
 
 // app.get("/addHoldings", async (req, res) => {
 //   let tempHoldings = [
@@ -215,3 +221,5 @@ app.listen(PORT, () => {
   mongoose.connect(uri);
   console.log("DB started!");
 });
+
+app.use("/", authRoute);
