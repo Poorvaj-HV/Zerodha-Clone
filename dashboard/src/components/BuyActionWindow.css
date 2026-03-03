@@ -1,0 +1,135 @@
+.buy-window {
+  width: 480px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  border: 1px solid #e0e0e0;
+}
+
+.buy-window .regular-order {
+  display: flex;
+  flex-direction: column;
+}
+
+.buy-window .inputs {
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.buy-window fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.buy-window legend {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.buy-window .radio-group {
+  display: flex;
+  gap: 15px;
+}
+
+.buy-window .radio-group label {
+  font-size: 0.9rem;
+  color: #444;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.buy-window .radio-group input {
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.buy-window .fields {
+  display: flex;
+  gap: 15px;
+}
+
+.buy-window .field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.buy-window .field-name {
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.buy-window .field input {
+  padding: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 2px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.buy-window .field input:focus {
+  border-color: #4184f3;
+}
+
+.buy-window .buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.buy-window .margin {
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.buy-window .margin span {
+  font-weight: 500;
+  margin-left: 5px;
+  color: #222;
+}
+
+.buy-window .btn-buy, 
+.buy-window .btn-cancel {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.buy-window .btn-buy {
+  background-color: #4184f3;
+  color: #fff;
+}
+
+.buy-window .btn-buy:hover {
+  background-color: #3367d6;
+}
+
+.buy-window .btn-cancel {
+  background-color: transparent;
+  color: #666;
+  border: 1px solid #e0e0e0;
+  margin-left: 10px;
+}
+
+.buy-window .btn-cancel:hover {
+  background-color: #f5f5f5;
+  color: #333;
+}
